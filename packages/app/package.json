@@ -1,0 +1,32 @@
+{
+  "name": "@eywaria-tpl-uiapp/app",
+  "version": "1.0.0",
+  "description": "Browser entry for the smallest Eywarian web app — Vite, one SolidJS screen over the core API",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@eywaria-libs/icons": "workspace:*",
+    "@eywaria-libs/ui-integrations": "workspace:*",
+    "@eywaria-libs/ui-library": "workspace:*",
+    "@eywaria-libs/ui-prebuilt": "workspace:*",
+    "@eywaria/eywaria-client-solidjs": "workspace:*",
+    "@solidjs/router": "1.0.0",
+    "@eywaria-tpl-uiapp/client": "workspace:*",
+    "@eywaria-tpl-uiapp/core": "workspace:*",
+    "@eywaria-tpl-uiapp/eywarian": "workspace:*",
+    "solid-js": "1.9.15"
+  },
+  "devDependencies": {
+    "@eywaria-libs/eywarian-vite": "workspace:*",
+    "@types/node": "22.15.21",
+    "typescript": "6.0.3",
+    "vite": "8.0.14",
+    "vite-plugin-solid": "2.11.0"
+  }
+}

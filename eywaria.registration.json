@@ -1,0 +1,28 @@
+{
+  "$schema": "../../eywaria/packages/system/cli/registry-cli/schema/eywaria.registration.schema.json",
+  "schemaVersion": 1,
+  "eywarians": [
+    {
+      "eywarianId": "eywaria-tpl-uiapp",
+      "displayName": "UI app",
+      "kind": "app",
+      "definitions": ["packages/eywarian/src"],
+      "users": "owner-reach",
+      "origins": ["http://localhost:4220", "http://127.0.0.1:4220"]
+    }
+  ],
+  "apps": [
+    {
+      "id": "eywaria-tpl-uiapp-web",
+      "name": "UI app",
+      "kind": "web-app",
+      "path": "packages/app",
+      "eywarian": "eywaria-tpl-uiapp",
+      "channels": ["web-cdn"],
+      "build": {
+        "command": "pnpm build",
+        "output": "dist"
+      }
+    }
+  ]
+}
